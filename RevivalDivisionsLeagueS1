@@ -1,8 +1,8 @@
 {
-	"Name": "",
-	"Version": 1793198036,
+	"Name": "RDL post10.3.0",
+	"Version": 1795695692,
 	"MaxPerkRepetition": 1,
-	"GlobalNotes": "CROSS PING BALANCING\n\nThe following perks are general banned:\nBlood Echo\nHex: Ruin\nScourge Hook: Weeping Wounds\nSloppy Butcher\n\nAdditionally, every ADD-ON that inflicts HAEMORRHAGE is BANNED. (List on Discord)",
+	"GlobalNotes": "CROSS PING BALANCING\n\nThe following perks are general banned:\nBlood Echo\nHex: Ruin\nScourge Hook: Monstrous Shrine\nScourge Hook: Weeping Wounds\nSloppy Butcher\n\nAdditionally, every ADD-ON that inflicts HAEMORRHAGE is BANNED. (List on Discord)",
 	"Tiers": [
 		{
 			"Name": "General",
@@ -93,6 +93,7 @@
 				"153",
 				"163",
 				"244",
+				"321",
 				"168",
 				"169",
 				"171",
@@ -155,6 +156,7 @@
 				"181",
 				"264",
 				"212",
+				"219",
 				"220",
 				"250"
 			],
@@ -182,7 +184,8 @@
 				"170",
 				"283",
 				"181",
-				"212"
+				"212",
+				"219"
 			],
 			"SurvivorComboPerkBans": [],
 			"KillerComboPerkBans": []
@@ -218,7 +221,8 @@
 				"36"
 			],
 			"KillerIndvPerkBans": [
-				"283"
+				"283",
+				"219"
 			],
 			"SurvivorComboPerkBans": [],
 			"KillerComboPerkBans": []
@@ -955,7 +959,8 @@
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [
 				"53",
-				"107"
+				"107",
+				"326"
 			],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
@@ -1460,7 +1465,9 @@
 				5
 			],
 			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [],
+			"KillerIndvPerkBans": [
+				"219"
+			],
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [
 				"85"
@@ -1545,7 +1552,8 @@
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [
 				"107",
-				"123"
+				"123",
+				"326"
 			],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
@@ -2345,7 +2353,9 @@
 				4
 			],
 			"AntiFacecampPermitted": false,
-			"KillerIndvPerkBans": [],
+			"KillerIndvPerkBans": [
+				"219"
+			],
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
@@ -3508,8 +3518,7 @@
 				},
 				"Med-Kit": {
 					"Addons": [
-						2,
-						11
+						2
 					]
 				},
 				"Toolbox": {
@@ -3589,6 +3598,83 @@
 				},
 				"Map": {
 					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
+		},
+		{
+			"Name": "The Terrifier",
+			"KillerNotes": "",
+			"IsDisabled": false,
+			"Map": [
+				0
+			],
+			"BalanceTiers": [
+				0,
+				3
+			],
+			"SurvivorBalanceTiers": [
+				0,
+				3
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [
+				"307"
+			],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [
+				886,
+				889,
+				895,
+				888
+			],
+			"ItemWhitelist": [
+				0,
+				5,
+				25,
+				28
+			],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": [
+						2,
+						4
+					]
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": [
+						0,
+						1,
+						2,
+						3
+					]
+				},
+				"Map": {
+					"Addons": [
+						0,
+						1,
+						2
+					]
 				},
 				"Fog Vial": {
 					"Addons": []
